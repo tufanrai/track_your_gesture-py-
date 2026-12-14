@@ -1,0 +1,2 @@
+# For reference/onnx_pipeline.py, on top of ../requirements.txt
+onnxruntime==1.32.0
